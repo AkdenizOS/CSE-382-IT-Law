@@ -1,0 +1,203 @@
+{
+ "version": 2,
+ "code": "CSE 382",
+ "slug": "cse-382",
+ "repo": "CSE-382-IT-Law",
+ "title": "IT Law",
+ "program": "cse",
+ "year": 3,
+ "lead": "Forum gönderisinden otomatik karara kadar altı vakada aktörleri, hakları ve sorumlulukları incele.",
+ "start": {
+  "title": "İlk dersten başla",
+  "page": "?konu=internet-sujeleri"
+ },
+ "questions": "exams/questions.json",
+ "parts": [
+  {
+   "title": "Final · 8–12. haftalar",
+   "exam": "final",
+   "items": [
+    {
+     "kind": "lesson",
+     "slug": "internet-sujeleri",
+     "title": "Bir paylaşımın arkasında kim var?",
+     "file": "lessons/internet-sujeleri.html",
+     "min": 9
+    },
+    {
+     "kind": "lesson",
+     "slug": "bilisim-suclari",
+     "title": "Sisteme giriş ile veriye müdahale",
+     "file": "lessons/bilisim-suclari.html",
+     "min": 9
+    },
+    {
+     "kind": "lesson",
+     "slug": "elektronik-ticaret",
+     "title": "Sipariş ekranını denetle",
+     "file": "lessons/elektronik-ticaret.html",
+     "min": 9
+    },
+    {
+     "kind": "lesson",
+     "slug": "alan-adlari",
+     "title": "Alan adı kime ait izlenimi veriyor?",
+     "file": "lessons/alan-adlari.html",
+     "min": 9
+    },
+    {
+     "kind": "lesson",
+     "slug": "fikri-mulkiyet",
+     "title": "Bir çizimde hangi haklar var?",
+     "file": "lessons/fikri-mulkiyet.html",
+     "min": 9
+    },
+    {
+     "kind": "lesson",
+     "slug": "yapay-zeka",
+     "title": "Otomatik kararda sorumluluğu izle",
+     "file": "lessons/yapay-zeka.html",
+     "min": 9
+    }
+   ]
+  },
+  {
+   "title": "Final tekrarı",
+   "items": [
+    {
+     "kind": "questions",
+     "title": "Kavram alıştırmaları",
+     "hash": "alistirma",
+     "count": 12
+    }
+   ]
+  }
+ ],
+ "resources": [
+  {
+   "group": "Kitap",
+   "title": "Ian J. Lloyd · Information Technology Law",
+   "file": "resources/books/lloyd-information-technology-law.pdf"
+  },
+  {
+   "group": "Mevzuat",
+   "title": "5651 sayılı Kanun",
+   "file": "resources/legislation/5651.pdf"
+  },
+  {
+   "group": "Mevzuat",
+   "title": "İnternet Alan Adları Yönetmeliği",
+   "file": "resources/legislation/alan-adi.pdf"
+  },
+  {
+   "group": "Mevzuat",
+   "title": "Anayasa",
+   "file": "resources/legislation/anayasa.pdf"
+  },
+  {
+   "group": "Mevzuat",
+   "title": "Elektronik İmza Kanunu",
+   "file": "resources/legislation/e-imza.pdf"
+  },
+  {
+   "group": "Mevzuat",
+   "title": "Elektronik Ticaret Kanunu",
+   "file": "resources/legislation/e-ticaret.pdf"
+  },
+  {
+   "group": "Mevzuat",
+   "title": "EHK",
+   "file": "resources/legislation/ehk.pdf"
+  },
+  {
+   "group": "Mevzuat",
+   "title": "Evrensel Hizmet Kanunu",
+   "file": "resources/legislation/evrensel-hizmet.pdf"
+  },
+  {
+   "group": "Mevzuat",
+   "title": "FSEK",
+   "file": "resources/legislation/fsek.pdf"
+  },
+  {
+   "group": "Mevzuat",
+   "title": "KVKK",
+   "file": "resources/legislation/kvkk.pdf"
+  },
+  {
+   "group": "Mevzuat",
+   "title": "SMK",
+   "file": "resources/legislation/smk.pdf"
+  },
+  {
+   "group": "Mevzuat",
+   "title": "TCK",
+   "file": "resources/legislation/tck.pdf"
+  },
+  {
+   "group": "Mevzuat",
+   "title": "Uyuşmazlık çözüm mekanizması tebliği",
+   "file": "resources/legislation/uyusmazlik-tebligi.pdf"
+  },
+  {
+   "group": "Notlar ve duyuru",
+   "title": "Elektronik haberleşme",
+   "file": "resources/notes/elektronik-haberlesme.md"
+  },
+  {
+   "group": "Notlar ve duyuru",
+   "title": "Ex Machina · Özet",
+   "file": "resources/notes/ex-machina-ozet.md"
+  },
+  {
+   "group": "Notlar ve duyuru",
+   "title": "Ex Machina · Yorum",
+   "file": "resources/notes/ex-machina-yorum.md"
+  },
+  {
+   "group": "Notlar ve duyuru",
+   "title": "İnternet yönetimi",
+   "file": "resources/notes/internet-yonetimi.md"
+  },
+  {
+   "group": "Notlar ve duyuru",
+   "title": "KVKK",
+   "file": "resources/notes/kvkk.md"
+  },
+  {
+   "group": "Notlar ve duyuru",
+   "title": "Sınav duyurusu",
+   "file": "resources/notes/sinav-duyurusu.md"
+  },
+  {
+   "group": "Notlar ve duyuru",
+   "title": "Yargıda yapay zekâ",
+   "file": "resources/notes/yargida-yapay-zeka.md"
+  },
+  {
+   "group": "Ders notları",
+   "title": "Hafta 10",
+   "file": "resources/slides/hafta-10.pdf"
+  },
+  {
+   "group": "Ders notları",
+   "title": "Hafta 11",
+   "file": "resources/slides/hafta-11.pdf"
+  },
+  {
+   "group": "Ders notları",
+   "title": "Hafta 12",
+   "file": "resources/slides/hafta-12.pdf"
+  },
+  {
+   "group": "Ders notları",
+   "title": "Hafta 8",
+   "file": "resources/slides/hafta-8.pdf"
+  },
+  {
+   "group": "Ders notları",
+   "title": "Hafta 9",
+   "file": "resources/slides/hafta-9.pdf"
+  }
+ ]
+}

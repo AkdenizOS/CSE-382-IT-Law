@@ -1,0 +1,293 @@
+{
+  "version": 2,
+  "sources": {
+    "hafta-8": "8. hafta ders notu",
+    "hafta-9": "9. hafta ders notu",
+    "hafta-10": "10. hafta ders notu",
+    "hafta-11": "11. hafta ders notu",
+    "hafta-12": "12. hafta ders notu"
+  },
+  "groups": [
+    {
+      "id": "alistirma",
+      "title": "Alıştırmalar",
+      "exam": "practice",
+      "primary": true
+    }
+  ],
+  "topics": [
+    {
+      "id": "internet-sujeleri",
+      "title": "Bir paylaşımın arkasında kim var?",
+      "lesson": "internet-sujeleri"
+    },
+    {
+      "id": "bilisim-suclari",
+      "title": "Sisteme giriş ile veriye müdahale",
+      "lesson": "bilisim-suclari"
+    },
+    {
+      "id": "elektronik-ticaret",
+      "title": "Sipariş ekranını denetle",
+      "lesson": "elektronik-ticaret"
+    },
+    {
+      "id": "alan-adlari",
+      "title": "Alan adı kime ait izlenimi veriyor?",
+      "lesson": "alan-adlari"
+    },
+    {
+      "id": "fikri-mulkiyet",
+      "title": "Bir çizimde hangi haklar var?",
+      "lesson": "fikri-mulkiyet"
+    },
+    {
+      "id": "yapay-zeka",
+      "title": "Otomatik kararda sorumluluğu izle",
+      "lesson": "yapay-zeka"
+    }
+  ],
+  "papers": [],
+  "questions": [
+    {
+      "id": "alistirma-1",
+      "type": "mcq",
+      "group": "alistirma",
+      "topics": [
+        "internet-sujeleri"
+      ],
+      "stem": "Bir öğrenci kulübü kendi etkinlik metnini hazırladı. Bu fiilde rolü nedir?",
+      "options": [
+        "İçerik sağlayıcı",
+        "Yer sağlayıcı",
+        "Erişim sağlayıcı"
+      ],
+      "answer": 0,
+      "why": "Kulüp yayımlanacak bilgiyi oluşturdu.",
+      "ref": "Alıştırma · CSE 382 slaytları · 8. hafta",
+      "sources": [
+        "hafta-8"
+      ]
+    },
+    {
+      "id": "alistirma-2",
+      "type": "mcq",
+      "group": "alistirma",
+      "topics": [
+        "internet-sujeleri"
+      ],
+      "stem": "Bir işletme yalnızca forumun dosyalarını sunucularında barındırıyor. Hangi terim uygundur?",
+      "options": [
+        "Access provider",
+        "Hosting provider",
+        "Content provider"
+      ],
+      "answer": 1,
+      "why": "Barındırma hizmeti yer sağlayıcının işlevidir.",
+      "ref": "Alıştırma · CSE 382 slaytları · 8. hafta",
+      "sources": [
+        "hafta-8"
+      ]
+    },
+    {
+      "id": "alistirma-3",
+      "type": "mcq",
+      "group": "alistirma",
+      "topics": [
+        "bilisim-suclari"
+      ],
+      "stem": "Yalnızca hukuka aykırı giriş iddiası için haftalık notta hangi madde incelenir?",
+      "options": [
+        "TCK 244",
+        "TCK 245",
+        "TCK 243"
+      ],
+      "answer": 2,
+      "why": "243 sisteme girme veya sistemde kalma fiilini ele alır.",
+      "ref": "Alıştırma · CSE 382 slaytları · 9. hafta",
+      "sources": [
+        "hafta-9"
+      ]
+    },
+    {
+      "id": "alistirma-4",
+      "type": "mcq",
+      "group": "alistirma",
+      "topics": [
+        "bilisim-suclari"
+      ],
+      "stem": "Veriler silinmeden sistemin çalışması engelleniyor. Hangi olgu öne çıkar?",
+      "options": [
+        "İşleyişin engellenmesi",
+        "Kart kullanımı",
+        "Eserin çoğaltılması"
+      ],
+      "answer": 0,
+      "why": "244 kapsamındaki işleyişe müdahale için veri silinmesi örneğine ihtiyaç yoktur.",
+      "ref": "Alıştırma · CSE 382 slaytları · 9. hafta",
+      "sources": [
+        "hafta-9"
+      ]
+    },
+    {
+      "id": "alistirma-5",
+      "type": "mcq",
+      "group": "alistirma",
+      "topics": [
+        "elektronik-ticaret"
+      ],
+      "stem": "Ürün 80 TL, sabit teslimat 25 TL. Üç ürün için özette kaç TL görünmeli?",
+      "options": [
+        "240",
+        "265",
+        "315"
+      ],
+      "answer": 1,
+      "why": "Üç ürünün bedeline teslimat bir kez eklenir.",
+      "ref": "Alıştırma · CSE 382 slaytları · 10. hafta",
+      "sources": [
+        "hafta-10"
+      ]
+    },
+    {
+      "id": "alistirma-6",
+      "type": "mcq",
+      "group": "alistirma",
+      "topics": [
+        "elektronik-ticaret"
+      ],
+      "stem": "Yanlış adresin sipariş verilmeden giderilmesini hangi özellik sağlar?",
+      "options": [
+        "Kargo takibi",
+        "Teslim bildirimi",
+        "Onay ekranında adres düzenleme"
+      ],
+      "answer": 2,
+      "why": "Alıcı işlemi tamamlamadan hatalı girdiyi değiştirebilir.",
+      "ref": "Alıştırma · CSE 382 slaytları · 10. hafta",
+      "sources": [
+        "hafta-10"
+      ]
+    },
+    {
+      "id": "alistirma-7",
+      "type": "mcq",
+      "group": "alistirma",
+      "topics": [
+        "alan-adlari"
+      ],
+      "stem": "Markayla ilgisiz bir sitenin kendini resmî bayi gibi göstermesinde hangi risk öne çıkar?",
+      "options": [
+        "Ticari bağlantı konusunda yanıltma",
+        "Veri kaybı",
+        "Hizmet kesintisi"
+      ],
+      "answer": 0,
+      "why": "Görünüm işletmeler arasında yetki ilişkisi olduğu izlenimi yaratır.",
+      "ref": "Alıştırma · CSE 382 slaytları · 10. hafta",
+      "sources": [
+        "hafta-10"
+      ]
+    },
+    {
+      "id": "alistirma-8",
+      "type": "mcq",
+      "group": "alistirma",
+      "topics": [
+        "alan-adlari"
+      ],
+      "stem": "Alan adının markaya satılmak üzere alındığı iddiasını en doğrudan ne destekler?",
+      "options": [
+        "Sayfanın yüklenme süresi",
+        "Alan sahibinin satış teklifi",
+        "Tarayıcı sürümü"
+      ],
+      "answer": 1,
+      "why": "Teklifin muhatabı ve bedeli kayıt amacını değerlendirmeye yardımcı olur.",
+      "ref": "Alıştırma · CSE 382 slaytları · 10. hafta",
+      "sources": [
+        "hafta-10"
+      ]
+    },
+    {
+      "id": "alistirma-9",
+      "type": "mcq",
+      "group": "alistirma",
+      "topics": [
+        "fikri-mulkiyet"
+      ],
+      "stem": "Bir fotoğrafın bin kartpostala basılması hangi mali hakla en doğrudan ilgilidir?",
+      "options": [
+        "Adın belirtilmesi",
+        "Umuma arz",
+        "Çoğaltma"
+      ],
+      "answer": 2,
+      "why": "Baskı yeni nüshalar üretir.",
+      "ref": "Alıştırma · CSE 382 slaytları · 11. hafta",
+      "sources": [
+        "hafta-11"
+      ]
+    },
+    {
+      "id": "alistirma-10",
+      "type": "mcq",
+      "group": "alistirma",
+      "topics": [
+        "fikri-mulkiyet"
+      ],
+      "stem": "Bir işaretin rakip işletmelerin ürünlerini ayırt etmesi hangi kavramı tanımlar?",
+      "options": [
+        "Marka",
+        "Patent",
+        "Yayma hakkı"
+      ],
+      "answer": 0,
+      "why": "Markanın işlevi mal veya hizmetlerin ticari kaynağını ayırt etmektir.",
+      "ref": "Alıştırma · CSE 382 slaytları · 11. hafta",
+      "sources": [
+        "hafta-11"
+      ]
+    },
+    {
+      "id": "alistirma-11",
+      "type": "mcq",
+      "group": "alistirma",
+      "topics": [
+        "yapay-zeka"
+      ],
+      "stem": "Yanlış öneriyi görevlinin önleyip önleyemeyeceğini hangi bilgi aydınlatır?",
+      "options": [
+        "Modelin adı",
+        "Kararı değiştirme yetkisi",
+        "Ekran çözünürlüğü"
+      ],
+      "answer": 1,
+      "why": "Müdahale yetkisi insan denetiminin kapsamını gösterir.",
+      "ref": "Alıştırma · CSE 382 slaytları · 12. hafta",
+      "sources": [
+        "hafta-12"
+      ]
+    },
+    {
+      "id": "alistirma-12",
+      "type": "mcq",
+      "group": "alistirma",
+      "topics": [
+        "yapay-zeka"
+      ],
+      "stem": "Ders notundaki elektronik kişilik önerisi hangi soruya yanıt arar?",
+      "options": [
+        "Model kaç veriyle eğitildi?",
+        "Sunucu nerede çalışıyor?",
+        "Hak ve yükümlülüklerin muhatabı kim olabilir?"
+      ],
+      "answer": 2,
+      "why": "Kişilik tartışması sistemin hukuki statüsüne ilişkindir.",
+      "ref": "Alıştırma · CSE 382 slaytları · 12. hafta",
+      "sources": [
+        "hafta-12"
+      ]
+    }
+  ]
+}

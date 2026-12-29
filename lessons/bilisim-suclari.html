@@ -1,0 +1,28 @@
+<header class="lesson-head">
+<span class="chip chip--final">Final</span> <a href="../resources/slides/hafta-9.pdf">9. hafta · Ders notu (PDF)</a>
+<h1>Sisteme giriş ile veriye müdahale</h1>
+<p class="lead">Bir hesap açıldıktan sonra kayıtlar değişiyor. İki olayı hangi kanıtlarla ayırırsın?</p>
+</header>
+<article class="lesson">
+<section class="lsec" id="bilisim-suclari-1" data-min="3">
+<h2>Girişin kapsamı</h2>
+<div class="box box--intuition"><p>Bir çalışan kendi hesabıyla başka bir birimin panelini açıyor. Yetkisiz erişim (unauthorized access) tartışmasında TCK 243 için önce verilen iznin sınırını araştır.</p></div>
+<div class="quiz" id="bilisim-suclari-kontrol-1"><p class="quiz__q">Parolanın çalışması tek başına izin kanıtı mı?</p>
+<button class="quiz__opt">Evet<span class="why">Sistem teknik olarak fazla yetki vermiş olabilir.</span></button>
+<button class="quiz__opt" data-correct>Hayır<span class="why">Görev tanımı ve erişim izni ayrıca incelenir.</span></button>
+</div>
+</section>
+<section class="lsec" id="bilisim-suclari-2" data-min="3">
+<h2>Verideki fark</h2>
+<div class="box box--rule"><p>TCK 244 kapsamında sistemin işleyişine müdahale ile veri değişikliğini ayrı incele. Bir notun 60 yerine 90 görünmesi veri bütünlüğü (data integrity) ile ilgilidir.</p></div>
+<div class="quiz" id="bilisim-suclari-kontrol-2"><p class="quiz__q">Hangi kayıt değişikliği doğrudan gösterir?</p>
+<button class="quiz__opt" data-correct>Sürüm geçmişi<span class="why">İki değer ve değişim zamanı karşılaştırılabilir.</span></button>
+<button class="quiz__opt">Giriş saati<span class="why">Oturum zamanı hangi alanın değiştiğini göstermez.</span></button>
+</div>
+</section>
+<section class="lsec" id="bilisim-suclari-3" data-min="3">
+<h2>Olay çizelgesi</h2>
+<div class="box box--example"><p>Saat 09.00’da giriş, 09.04’te kayıt değişikliği var. $4$ dakikalık aralıkta hangi oturumun yazma işlemi yaptığını araştır.</p></div>
+<div class="box box--trap"><strong>Dikkat</strong><p>Zaman yakınlığı tek başına faili belirlemez. Otomatik güncelleme de aynı dakikada çalışmış olabilir.</p></div>
+</section>
+</article>
